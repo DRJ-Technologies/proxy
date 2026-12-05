@@ -23,9 +23,9 @@ load("@bazel_tools//tools/build_defs/repo:http.bzl", "http_archive")
 # 2. Update .bazelversion, envoy.bazelrc and .bazelrc if needed.
 #
 # Commit date: 2026-12-05
-ENVOY_SHA = "38c7bc7beed2ec58f97313229a83cb0c376a46c4"
+ENVOY_SHA = "1dc089eb5d061278ebad6e86ac99de87197e6f1e"
 
-ENVOY_SHA256 = "c5f172a187e6386b60d5395b004cd78c0386c60904c19cb4b2d000d3c903359f"
+ENVOY_SHA256 = "1441510927599d57ea9656c8cdd722d90ca436e73a2295944ba229631055c846"
 
 ENVOY_ORG = "DRJ-Technologies"
 
